@@ -22,6 +22,7 @@ public/media-data.json
 - Udemy URL：各講座のUdemyページURL
 
 Google Analytics 4設定手順
+https://analytics.google.com/analytics/web/#/analysis/a367602166p504132586
 1. GA4で新しいプロパティを作成
 2. 測定IDを取得（G-XXXXXXXXXX形式）
 3. media-data.jsonのGA4_TRACKING_IDを実際のIDに置換
